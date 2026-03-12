@@ -37,6 +37,7 @@ img-wrapper{
 }
 100%{
     transform: .scale(1);
+    ::view-transition
 }
 .banner{
     position: absolute;
